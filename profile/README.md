@@ -58,11 +58,10 @@ Fast-paced Team Deathmatch action on mobile.
 - ✅ Follow Discord ToS and game-specific rules
 - ✅ Have fun and help others survive!
 
-## 📞 Contact & Support
+## 📞 Support
 
-- **Discord:** [discord.gg/9bm9xZVS2D](https://discord.gg/9bm9xZVS2D)
-- **Issues:** Open a GitHub issue for website/server problems
-
+- **Discord (THZE CS1.6):** [discord.gg/9bm9xZVS2D](https://discord.gg/9bm9xZVS2D)
+- **Discord (Kontra):** [dsc.gg/thunderlike](https://dsc.gg/thunderlike)
 ---
 
 <div align="center">
